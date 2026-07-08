@@ -62,11 +62,7 @@ Small to medium React applications for learning components, hooks, state managem
 ## 📈 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rohan-code123&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohan-code123&layout=compact&theme=github_dark&hide_border=true"/>
-
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rohan-code123&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
