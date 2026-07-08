@@ -1,105 +1,131 @@
-# Hi there, I'm Rohan Chauhan 👋
+```markdown
+<div align="center">
 
-### 🚀 MERN Stack Developer | Frontend Enthusiast | Lifelong Learner
+# Hi 👋, I'm Rohan Chauhan
 
-I'm a passionate developer from India who enjoys building modern, responsive, and user-friendly web applications. Currently, I'm focused on mastering the MERN Stack and improving my problem-solving skills by working on real-world projects.
+### 💻 MERN Stack Developer • Frontend Developer • Lifelong Learner
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+Developer;MERN+Stack+Learner;Always+Learning+New+Things" />
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 🌱 Currently learning **MongoDB, Express.js, React, and Node.js**
-- 💻 Building full-stack web applications with the MERN Stack
-- 🎯 Goal: Become a Professional Full Stack Developer
-- 📚 Always learning new technologies and best practices
-- ⚡ Fun Fact: I love turning ideas into interactive web experiences.
+<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+- 🌱 Currently learning **MongoDB, Express.js, React & Node.js**
+- 💼 Building real-world Full Stack Projects
+- 🎯 Goal: Become a Professional Software Engineer
+- 📚 Learning every day and improving my coding skills
+- 💡 Passionate about Web Development & Open Source
+- ⚡ Fun Fact: I love building things that solve real problems.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
+
+### Languages
+
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Frontend
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- React
-- Responsive Design
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### Backend
-- Node.js
-- Express.js
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Database
-- MongoDB
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### Tools
-- Git
-- GitHub
-- VS Code
-- Postman
-- npm
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 🚀 Current Focus
+# 📈 GitHub Statistics
 
-- Learning Backend Development
-- Building Full Stack Projects
-- Improving JavaScript Skills
-- Writing Clean & Maintainable Code
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 📂 Featured Projects
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 📊 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🚀 Featured Projects
 
 ### 🛒 MERN E-Commerce Website
-A complete e-commerce application with authentication, shopping cart, product management, and responsive UI.
+> Complete e-commerce platform with authentication, shopping cart, admin dashboard, and MongoDB.
 
-### 🌐 Responsive Website Collection
-A collection of responsive websites built using HTML, CSS, and JavaScript.
+### 🌐 Responsive Websites
+> Modern responsive websites built using HTML, CSS, JavaScript, and React.
 
 ### ⚛️ React Projects
-Small to medium React applications for learning components, hooks, state management, and APIs.
+> Projects demonstrating Hooks, APIs, Routing, State Management, and Responsive UI.
 
 ---
 
-## 📈 GitHub Stats
+# 🎯 Current Goals
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
+- ✅ Master the MERN Stack
+- ✅ Contribute to Open Source
+- ✅ Build Production-Ready Projects
+- ✅ Improve DSA & Problem Solving
+- ✅ Land a Full Stack Developer Role
 
 ---
 
-## 🔥 GitHub Streak
+# 🌐 Connect With Me
 
-<p align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
-
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN)
 
 ---
 
-## 🌐 Connect With Me
+<div align="center">
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: Add Your LinkedIn
-- Portfolio: Coming Soon
-
----
-
-## 💡 Favorite Quote
-
-> "First, solve the problem. Then, write the code."
-
-— John Johnson
-
----
+### 💬 "Code. Learn. Build. Repeat."
 
 ⭐ Thanks for visiting my profile!
-If you like my projects, consider giving them a ⭐.
+
+</div>
+```
