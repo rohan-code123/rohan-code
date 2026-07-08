@@ -1,89 +1,105 @@
-┌─────────────────────────────────────────────────────────────┐
-│                    Custom Hero Banner                       │
-│                                                             │
-│               👋 Hi, I'm Rohan Chauhan                      │
-│         MERN Stack Developer • Problem Solver               │
-│                                                             │
-│        Animated Typing Effect + Professional Badges         │
-└─────────────────────────────────────────────────────────────┘
+# Hi there, I'm Rohan Chauhan 👋
 
-About Me
-──────────────────────────────────────────────────────────────
+### 🚀 MERN Stack Developer | Frontend Enthusiast | Lifelong Learner
 
-Animated coding GIF            About You
-                               • Currently learning MERN
-                               • Building E-Commerce Project
-                               • Open Source Learner
-                               • Frontend Developer
-                               • Goal: Full Stack Developer
+I'm a passionate developer from India who enjoys building modern, responsive, and user-friendly web applications. Currently, I'm focused on mastering the MERN Stack and improving my problem-solving skills by working on real-world projects.
 
-──────────────────────────────────────────────────────────────
+---
 
-Tech Stack (Modern Icons)
+## 👨‍💻 About Me
 
-HTML CSS JavaScript React
+- 🌱 Currently learning **MongoDB, Express.js, React, and Node.js**
+- 💻 Building full-stack web applications with the MERN Stack
+- 🎯 Goal: Become a Professional Full Stack Developer
+- 📚 Always learning new technologies and best practices
+- ⚡ Fun Fact: I love turning ideas into interactive web experiences.
 
-Node Express MongoDB
+---
 
-Git GitHub VS Code Postman npm
+## 🛠️ Tech Stack
 
-──────────────────────────────────────────────────────────────
+### Frontend
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React
+- Responsive Design
 
-GitHub Analytics
+### Backend
+- Node.js
+- Express.js
 
-📈 Stats
+### Database
+- MongoDB
 
-🔥 Streak
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+- npm
 
-💻 Most Used Languages
+---
 
-──────────────────────────────────────────────────────────────
+## 🚀 Current Focus
 
-Current Projects
+- Learning Backend Development
+- Building Full Stack Projects
+- Improving JavaScript Skills
+- Writing Clean & Maintainable Code
 
-🛒 MERN Ecommerce
+---
 
-🌐 Portfolio Website
+## 📂 Featured Projects
 
-📺 Code Dose
+### 🛒 MERN E-Commerce Website
+A complete e-commerce application with authentication, shopping cart, product management, and responsive UI.
 
-──────────────────────────────────────────────────────────────
+### 🌐 Responsive Website Collection
+A collection of responsive websites built using HTML, CSS, and JavaScript.
 
-Learning Journey
+### ⚛️ React Projects
+Small to medium React applications for learning components, hooks, state management, and APIs.
 
-Frontend
-██████████ 100%
+---
 
-JavaScript
-████████░░ 80%
+## 📈 GitHub Stats
 
-React
-███████░░░ 70%
+<p align="center">
 
-Backend
-████░░░░░░ 40%
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true"/>
 
-MongoDB
-███░░░░░░░ 30%
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true"/>
 
-──────────────────────────────────────────────────────────────
+</p>
 
-GitHub Activity Graph
+---
 
-──────────────────────────────────────────────────────────────
+## 🔥 GitHub Streak
 
-Snake Animation
+<p align="center">
 
-──────────────────────────────────────────────────────────────
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=github-dark&hide_border=true"/>
 
-Developer Quote
+</p>
 
-"Code. Learn. Build. Repeat."
+---
 
-──────────────────────────────────────────────────────────────
+## 🌐 Connect With Me
 
-Connect With Me
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: Add Your LinkedIn
+- Portfolio: Coming Soon
 
-GitHub
-LinkedIn
-Email
+---
+
+## 💡 Favorite Quote
+
+> "First, solve the problem. Then, write the code."
+
+— John Johnson
+
+---
+
+⭐ Thanks for visiting my profile!
+If you like my projects, consider giving them a ⭐.
